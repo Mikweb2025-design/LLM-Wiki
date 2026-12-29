@@ -1,5 +1,9 @@
 # 📚 LLM Wiki
 
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=info%40daniele-michelin.com&currency_code=EUR&no_recurring=1)
+
+If this project helps you, you can support it with a **one-time donation** via PayPal (info@daniele-michelin.com). No subscription.
+
 > Intelligent RAG wiki — chat (text + voice) over your documents. Fast hybrid search, streaming answers, auto-tagged library, configurable charts — even from chat.
 
 ![LLM Wiki](screenshots/dashboard.png)
